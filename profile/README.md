@@ -8,9 +8,9 @@ As AI moves from a productivity tool into how your organization operates, it bec
 
 ### Why now
 
-- **AI spend is a managed expense.** Usage-based billing grows quickly and is hard to forecast. You need to meter, route and cap usage against your own definitions, not each provider's.
+- **AI spend needs to be managed like any other cost.** Usage-based billing grows fast and is hard to forecast, and every provider meters it differently. You need to meter, route and cap usage on your own terms.
 - **The terms of hosted AI change without notice.** Providers change prices, retire models and edit guardrails on their own schedule. A workflow you have validated should not depend on something that can change under you.
-- **New capacity is coming online outside the hyperscalers.** Fresh GPU supply sits idle without a stack to turn it into AI. An open stack lets you use it, switch providers or move on-premises without re-platforming.
+- **New GPU capacity is coming online outside the hyperscalers.** Without a software stack to run models on it, that capacity sits idle. An open stack lets you put it to work, switch providers or move on-premises without re-platforming.
 
 ### What you get
 
