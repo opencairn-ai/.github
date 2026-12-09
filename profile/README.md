@@ -1,4 +1,4 @@
-<h1><img src="assets/opencairn-alpha-banner.jpg" alt="Codename: OpenCairn — The sovereign, open source AI stack. A Mozilla x Mila research collaboration" width="100%"></h1>
+<img src="assets/opencairn-alpha-banner.jpg" alt="Codename: OpenCairn — The sovereign, open source AI stack. A Mozilla x Mila research collaboration" width="100%">
 
 Your organization must be able to adopt AI on its own terms: safely, easily and
 cost-effectively. The models are not the problem. Deploying and running them is.
