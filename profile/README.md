@@ -1,11 +1,9 @@
-<h1><img src="assets/cairn-alpha-banner.png" alt="Cairn Alpha, by Mozilla and Mila" width="100%"></h1>
-
-**The sovereign, open source AI stack.**
+<h1><img src="assets/opencairn-alpha-banner.jpg" alt="Codename: OpenCairn — The sovereign, open source AI stack. A Mozilla x Mila research collaboration" width="100%"></h1>
 
 Your organization must be able to adopt AI on its own terms: safely, easily and
 cost-effectively. The models are not the problem. Deploying and running them is.
 
-Cairn is an open source AI stack that an organization installs and operates on
+OpenCairn is an open source AI stack that an organization installs and operates on
 infrastructure that it controls.
 
 - **Your data and your policies stay on your infrastructure.** Everything runs
@@ -17,7 +15,7 @@ infrastructure that it controls.
   you own or share. Costs are predictable, and you do not depend on one
   vendor.
 
-### Our approach to building Cairn
+### Our approach to building OpenCairn
 
 - **Tested open source components.** We specify what each layer must do. We
   test existing open source components against that specification. Then we
