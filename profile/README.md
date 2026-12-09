@@ -1,40 +1,25 @@
-<h1><img src="assets/cairn-alpha-banner.png" alt="Cairn Alpha, by Mozilla and Mila" width="100%"></h1>
+<img src="assets/opencairn-preview-banner.jpg" alt="Codename: OpenCairn — The sovereign, open source AI stack. A Mozilla x Mila research collaboration" width="100%">
 
-**The sovereign, open source AI stack.**
+**OpenCairn is the sovereign, open source AI stack you'd otherwise assemble yourself, already integrated and maintained as one.**
 
-Your organization must be able to adopt AI on its own terms: safely, easily and
-cost-effectively. The models are not the problem. Deploying and running them is.
+The models are not the problem. Deploying and running them is.
 
-Cairn is an open source AI stack that an organization installs and operates on
-infrastructure that it controls.
+As AI moves from a productivity tool into how your organization operates, it becomes something you must control, govern and assess. A stack for that is hard to assemble, so we assembled it for you: model serving, a gateway, observability and security, integrated from open source components and maintained as one. There is no proprietary core. Components are bound by open interface contracts, and any component that meets a contract can be swapped without reworking the rest. Your teams connect once, to a single inference API, on the compute of your organization.
 
-- **Your data and your policies stay on your infrastructure.** Everything runs
-  on infrastructure that you control. You can inspect and replace each
-  component.
-- **Open source, without the assembly.** A tested stack. You install, upgrade
-  and operate it from its documentation.
-- **You own your capacity and your choices.** AI runs on infrastructure that
-  you own or share. Costs are predictable, and you do not depend on one
-  vendor.
+### Why now
 
-### Our approach to building Cairn
+- **AI spend needs to be managed like any other cost.** Usage-based billing grows fast and is hard to forecast, and every provider meters it differently. You need to meter, route and cap usage on your own terms.
+- **The terms of hosted AI change without notice.** Providers change prices, retire models and edit guardrails on their own schedule. A workflow you have validated should not depend on something that can change under you.
+- **New GPU capacity is coming online outside the hyperscalers.** Without a software stack to run models on it, that capacity sits idle. An open stack lets you put it to work, switch providers or move on-premises without re-platforming.
 
-- **Tested open source components.** We specify what each layer must do. We
-  test existing open source components against that specification. Then we
-  select and integrate the best fit.
-- **Replaceable by contract.** We publish the interface contracts that each
-  component must satisfy. A component that satisfies them can replace another
-  one without rework.
-- **Your teams keep their tools.** Teams keep the chat assistants and coding
-  agents that they use now. They connect these tools to one API, on the
-  compute of your organization.
-- **Composition, not creation.** We write the code that connects components,
-  not new components. Where no suitable open source component exists, we
-  publish a specification.
+### What you get
 
-**The Alpha release is coming soon.** Go to [opencairn.ai](https://opencairn.ai)
-to learn more.
+- **Your data, your policies, your logs.** Everything runs on infrastructure you control. Nothing crosses a boundary you did not draw.
+- **Fixed capacity instead of variable spend.** AI runs on hardware you own or share, and work goes to frontier APIs only where their quality is needed.
+- **Stability on your schedule.** Keep a validated model version as long as you need it, and set your own guardrails.
 
-Contact us at [bonjourhi@opencairn.ai](mailto:bonjourhi@opencairn.ai).
+Every component is tested against its contract, and the stack ships as a single repository: [cairn-stack](https://github.com/opencairn-ai/cairn-stack).
 
-A research collaboration between [Mozilla](https://www.mozilla.org/) and [Mila](https://mila.quebec/en).
+**The Preview release is out.** Get it from the latest release in this organization, or read the docs at [opencairn.ai](https://opencairn.ai).
+
+A research collaboration between [Mozilla](https://www.mozilla.org/) and [Mila](https://mila.quebec/en/).
