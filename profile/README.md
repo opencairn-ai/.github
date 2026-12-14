@@ -1,8 +1,8 @@
-<img src="assets/opencairn-preview-banner.jpg" alt="Codename: OpenCairn — The sovereign, open source AI stack. A Mozilla x Mila research collaboration" width="100%">
+<img src="assets/opencairn-preview-banner.jpg" alt="OpenCairn: The sovereign, open source AI stack. A Mozilla x Mila research collaboration" width="100%">
 
 **OpenCairn is the sovereign, open source AI stack you'd otherwise assemble yourself, already integrated and maintained as one.**
 
-The models are not the problem. Deploying and running them is.
+The intelligence of open-weight models is no longer the blocker. Deploying and running them is.
 
 As AI moves from a productivity tool into how your organization operates, it becomes something you must control, govern and assess. A stack for that is hard to assemble, so we assembled it for you: model serving, a gateway, observability and security, integrated from open source components and maintained as one. There is no proprietary core. Components are bound by open interface contracts, and any component that meets a contract can be swapped without reworking the rest. Your teams connect once, to a single inference API, on the compute of your organization.
 
@@ -10,7 +10,7 @@ As AI moves from a productivity tool into how your organization operates, it bec
 
 - **AI spend needs to be managed like any other cost.** Usage-based billing grows fast and is hard to forecast, and every provider meters it differently. You need to meter, route and cap usage on your own terms.
 - **The terms of hosted AI change without notice.** Providers change prices, retire models and edit guardrails on their own schedule. A workflow you have validated should not depend on something that can change under you.
-- **New GPU capacity is coming online outside the hyperscalers.** Without a software stack to run models on it, that capacity sits idle. An open stack lets you put it to work, switch providers or move on-premises without re-platforming.
+- **You can put new GPU capacity to work.** Much of the capacity coming online outside the hyperscalers sits idle for lack of a software stack to run models on it. An open stack lets you use the hardware you own or rent, switch providers or move on-premises without re-platforming.
 
 ### What you get
 
