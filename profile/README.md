@@ -18,7 +18,7 @@ As AI moves from a productivity tool into how your organization operates, it bec
 - **Fixed capacity instead of variable spend.** AI runs on hardware you own or share, and work goes to frontier APIs only where their quality is needed.
 - **Stability on your schedule.** Keep a validated model version as long as you need it, and set your own guardrails.
 
-Every component is tested against its contract, and the stack ships as a single repository: [cairn-stack](https://github.com/opencairn-ai/cairn-stack).
+Every component is tested against its contract, and the stack ships as a single repository: [cairn-stack](https://github.com/opencairn-ai/opencairn-stack).
 
 **The Preview release is out.** Get it from the latest release in this organization, or read the docs at [opencairn.ai](https://opencairn.ai).
 
